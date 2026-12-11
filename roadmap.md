@@ -15,3 +15,8 @@
 - [x] Add five listings with stored photos, four revenue entries and five linked expenses to the QA account only.
 - [x] Add four playable/downloadable sample media files and five clearly marked sample documents using actual file sizes.
 - [x] Verify all five tabs while signed in as the QA account, preserving existing records and access.
+
+# Auth page redesign
+- [x] Replace the single centered sign-in card with a two-column trial showcase and responsive form layout.
+- [x] Preserve existing email, Google, password recovery, consent, and redirect flows while updating mode-specific copy.
+- [x] Add the requested trial value preview, pricing summary, and mobile-first presentation; check desktop and mobile rendering.

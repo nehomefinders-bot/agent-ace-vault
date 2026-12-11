@@ -355,6 +355,22 @@
 }
 
 @layer components {
+  .auth-showcase-surface {
+    background-color: var(--spotlight);
+    background-image:
+      radial-gradient(
+        72% 45% at 92% 6%,
+        color-mix(in oklab, var(--spotlight-gold) 13%, transparent),
+        transparent 72%
+      ),
+      radial-gradient(
+        55% 44% at 0% 85%,
+        color-mix(in oklab, var(--spotlight-glow) 8%, transparent),
+        transparent 74%
+      ),
+      linear-gradient(155deg, var(--spotlight), var(--spotlight-elevated));
+  }
+
   .glass {
     background-color: color-mix(in oklab, var(--color-card) 55%, transparent);
     backdrop-filter: blur(10px) saturate(160%);
