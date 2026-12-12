@@ -17,6 +17,6 @@
 - [x] Verify all five tabs while signed in as the QA account, preserving existing records and access.
 
 # Auth page redesign
-- [x] Replace the single centered sign-in card with a two-column trial showcase and responsive form layout.
-- [x] Preserve existing email, Google, password recovery, consent, and redirect flows while updating mode-specific copy.
-- [x] Add the requested trial value preview, pricing summary, and mobile-first presentation; check desktop and mobile rendering.
+- [ ] Replace the crowded trial showcase with a minimalist two-column sign-in layout and three short benefit lines.
+- [ ] Fit the supplied Massachusetts Colonial photo cleanly with no overlay or distortion.
+- [ ] Preserve email, Google, password recovery, consent, and redirect flows; verify desktop and mobile layouts.
